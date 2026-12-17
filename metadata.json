@@ -1,0 +1,6 @@
+{
+  "name": "Year-in-Review Analyst",
+  "description": "Upload annual documents, extract structured insights, visualize key metrics and trends, chat with your files, and export executive reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
